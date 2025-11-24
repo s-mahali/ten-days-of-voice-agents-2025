@@ -1,0 +1,30 @@
+[
+  {
+    "date": "2025-11-24",
+    "time": "19-32-08",
+    "mood": "stressed",
+    "energy_level": "medium",
+    "objectives": [
+      "finish the proposal",
+      "go for a quick walk",
+      "call my mom"
+    ],
+    "stress_factors": [
+      "proposal deadline tomorrow and haven't started yet"
+    ],
+    "agent_summary": "You're feeling stressed with medium energy due to an upcoming proposal deadline. You plan to finish the proposal and either go for a quick walk or call your mom today."
+  },
+  {
+    "date": "2025-11-24",
+    "time": "19-40-35",
+    "mood": "much better",
+    "energy_level": "high",
+    "objectives": [
+      "go to the gym",
+      "meal prep",
+      "start next project"
+    ],
+    "stress_factors": [],
+    "agent_summary": "The user reported feeling much better and energized. Their objectives for today are to go to the gym, do meal prep, and start their next project."
+  }
+]
